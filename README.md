@@ -22,8 +22,21 @@ python git.py
 python main.py
 ```
 
-`main.py` and `utils/calculator.py` are placeholders at this checkpoint; no calculator behavior is implemented yet. This is a learning repository, not a web application, so a UI screenshot is not applicable. Use terminal output as its execution preview.
+`main.py` and `utils/calculator.py` are placeholders at this checkpoint; no calculator behavior is implemented yet. This is a learning repository, not a web application, so a UI screenshot is not applicable. Use the real terminal output below as its execution preview.
 
 ## Development
 
 Add exercises as small, focused modules. When adding calculator behavior, include input validation and tests before documenting it as implemented.
+
+
+## Verified terminal preview
+
+Executed from a clean clone of this repository:
+
+```console
+> python git.py
+this is file git.py
+> python main.py
+```
+
+The second command exits without output because main.py is currently empty.
